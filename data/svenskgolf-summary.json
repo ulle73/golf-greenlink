@@ -1,0 +1,17 @@
+{
+  "source": "svenskgolf_golfguiden_api",
+  "apiBase": "https://www.svenskgolf.se/wp-json/svenskgolf/v1/clubs/",
+  "scrapedAt": "2026-05-31T23:17:58.946Z",
+  "apiTotal": 438,
+  "apiTotalPages": 22,
+  "apiPerPage": 20,
+  "rawCount": 438,
+  "normalizedCount": 438,
+  "quality": {
+    "withEmail": 437,
+    "withPhone": 430,
+    "withWebsite": 436,
+    "withCoordinates": 431,
+    "withGreenfee": 251
+  }
+}
